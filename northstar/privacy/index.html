@@ -24,7 +24,7 @@
 
 <h1>North Star Privacy Policy</h1>
 <p class="meta">
-  Effective date: 2026-09-27<br>
+  Effective date: 2026-11-21<br>
   Developer: Tile Seventeen, Japan<br>
   Contact: <a href="mailto:tileseventeen@gmail.com">tileseventeen@gmail.com</a>
 </p>
@@ -38,9 +38,10 @@ iOS.</p>
 <ul>
   <li>The game uses your device's location to draw the map around you and
     play the game. It does not use your location in the background.</li>
-  <li>Your exact GPS position never leaves your device. To draw the map, the
-    game asks our map server for map tiles around you, which tells the
-    server roughly where you are (to within a few hundred meters).</li>
+  <li>Your location never leaves your device. The map comes with the app,
+    so the game doesn't ask any server for it.</li>
+  <li>The current version doesn't send anything about you or your device
+    over the internet: not to us, not to anyone else.</li>
   <li>There are no accounts, no sign-in, and no analytics or advertising in
     the current version.</li>
   <li>Your game progress, including the "home" location you choose, is
@@ -56,23 +57,11 @@ you have granted location permission.</p>
 <p><strong>How it's used on your device:</strong> The game uses your precise
 location to place your character on the map and to spawn nearby monsters.
 This happens on your device.</p>
-<p><strong>What leaves your device:</strong> To draw the map, the game
-downloads map tiles from our map server. A tile covers a square area of
-roughly 150–300 meters per side, and the game requests the tiles around
-you. Our server therefore learns your approximate area, but not your exact
-GPS position. With each request our server also receives your device's IP
-address, which is a normal part of any internet connection.</p>
-<p><strong>What our server does with it:</strong> It returns map data for
-those tiles. The map data is OpenStreetMap data that we host ourselves, so
-<strong>no third-party map service ever receives your location, your IP
-address, or anything about you or your device.</strong></p>
-<p><strong>Retention:</strong> Our server does not log requests. It keeps
-recently used map data in memory so it can answer faster, but that cache is
-keyed by map tile only: it contains no information about who requested a
-tile and cannot be used to identify you. Our hosting provider, Fly.io,
-handles network traffic (including IP addresses) to run and protect the
-service, as described in
-<a href="https://fly.io/legal/privacy-policy/">Fly.io's privacy statement</a>.</p>
+<p><strong>What leaves your device:</strong> Nothing. The map of your
+surroundings is built from OpenStreetMap data that ships inside the app, so
+drawing it doesn't need a map server. Neither we nor any third party
+receive your location, your IP address, or anything else about you or your
+device.</p>
 
 <h3>Game data (stays on your device)</h3>
 <p>Your level, stats, items, currency, and the home location you set are
@@ -90,17 +79,25 @@ does not include analytics, crash reporting, or advertising, and does not
 track you across other apps or websites.</p>
 
 <h2>Sharing</h2>
-<p>We don't sell your data, and we don't share it with third parties for
-their own purposes. Our hosting provider (Fly.io) processes network traffic
-only to run the map service for us, as described above. We
-may disclose information if required by law.</p>
+<p>We don't sell your data, and we don't share it with anyone. In the
+current version there is nothing to share: the game doesn't send us any
+data.</p>
 
-<h2>Planned changes: ads and analytics</h2>
+<h2>Planned changes</h2>
+<h3>Ads and analytics</h3>
 <p>We plan to add optional rewarded ads and basic analytics in a future
 version. Before that version ships, we will update this policy to name the
 providers and describe what they collect. Where the law requires it (for
 example in the EU/UK), we will ask for your consent before using data for
 personalized ads.</p>
+
+<h3>Map downloads</h3>
+<p>We may later let the game download maps of other regions from our
+server instead of shipping them all inside the app. A map file covers a
+large area, tens of kilometers across, so downloading one would tell our
+server only the broad region you're in, along with your IP address, as any
+download does. Before that version ships, we will update this policy to
+describe it.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
@@ -123,8 +120,8 @@ child has provided us personal information, contact us and we will delete
 it.</p>
 
 <h2>Security</h2>
-<p>Communication between the app and our map server is encrypted
-(HTTPS).</p>
+<p>The current version doesn't communicate with our servers. If a later
+version does, that communication will be encrypted (HTTPS).</p>
 
 <h2>Changes to this policy</h2>
 <p>We'll post any changes on this page and update the effective date above.
